@@ -4,6 +4,14 @@ I am a freshman at the University of Maryland. Most of my projects involve robot
 
 ## Projects
 
+### [Angad IdP](https://codeberg.org/tendulkar/angad-idp)
+
+An identity provider written in Rust, Go, and Svelte for my homelab, meant to run alongside Authelia. An LDAP outpost is provided (similar to how authentik's works).
+
+### [`transit`](https://codeberg.org/tendulkar/transit)
+
+An transport- and async-framework-agnostic RPC protocol where everything, including protocol schemas, are written entirely in Rust. A `route` fails unless the client and server agree on its entire request-response schema (through type hashing). `uniffi` is used to generate Rust bindings for other languages (Go bindings are used in production for [Angad IdP](https://codeberg.org/tendulkar/angad-idp)).
+
 ### [`fluidsim`](https://codeberg.org/tendulkar/fluidsim)
 
 A 2D SPH fluid simulation that I upgraded to 3D for my AP Physics final project. Sebastian Lague's [first fluid simulation video](https://www.youtube.com/watch?v=rSKMYc1CQHE) was a big inspiration. Somehow, I managed to write everything in Rust, including `wgpu` for the host code and `rust-gpu` for the shaders, which compiled to SPIR-V.
