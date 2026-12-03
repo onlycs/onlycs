@@ -43,16 +43,8 @@ Truly the epitome of "shoving Rust in places it doesn't belong:" a tiny operatin
 
 This started as a janky programming language that transpiled Rust-ish code into Java, mostly because I was taking AP Computer Science and did not enjoy writing boilerplate. Currently, I'm working on hacking `rustc` to see if I can get the combined power of the MIR, HIR, and THIR to get some actual Rust compiling up to Java.
 
-### [`kbnt`](https://codeberg.org/tendulkar/kbnt) -- Keyboard over NetworkTables
+## Regarding AI
 
-We got fancy new controllers with extra paddles which could act as keyboard keys, but not as separate controller buttons. I wrote an itty-bitty Rust program, making use of some low-level Windows API hooks to catch those keypresses and send them to the robot.
+For the most part (i.e. with the exception of `gtklock-plugin-parallel-auth`), every project on Codeberg is almost entirely hand-coded with little to no AI usage (except for the research phase). Projects which make heavy use of AI are kept on my GitHub and are prefixed with `vibe-`.
 
-It also got [flagged as a keylogger by my school’s antivirus](https://angad.page/blog/kbnt/).
-
-### [`mensura`](https://codeberg.org/tendulkar/mensura)
-
-A units-of-measure library I made in about a day and will probably use for every physics-related project from here on out. `uom` takes too long to compile, what else can I say?
-
-### Other rabbit holes
-
-I contributed [dynamic NetworkTables struct parsing](https://github.com/Gold872/elastic_dashboard/pull/225) to Elastic Dashboard, maintain a k3s homelab (working on publishing GitOps), and once made a proof-of-concept chessboard that moved pieces with electromagnets.
+Sometimes, I'll use AI to make minor improvements to long-running services (`angad-idp` as an example).
